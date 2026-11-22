@@ -23,7 +23,7 @@ I am learning web development step by step, focusing on core concepts, clean cod
 
 🎯 Current Focus
 
-- Strengthening HTML, CSS, and JavaScript fundamentals
+- Strengthening HTML, CSS, and JavaScript node.js fundamentals
 - Writing clean, maintainable code
 - Building practical projects
 - Learning responsive design and accessibility

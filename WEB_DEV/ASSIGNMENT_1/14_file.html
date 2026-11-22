@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested and Responsive Tables</title>
+</head>
+<body>
+
+    <h2>Nested Table</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Student</th>
+            <th>Contact Details</th>
+        </tr>
+
+        <tr>
+            <td>Prashant</td>
+            <td>
+                <table border="1" cellpadding="5">
+                    <tr>
+                        <th>Email</th>
+                        <td>student@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <th>City</th>
+                        <td>Amethi</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Responsive Table</h2>
+
+    <div style="overflow-x:auto;">
+
+        <table border="1" cellpadding="10"
+               style="min-width:600px;">
+
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Semester</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Aman</td>
+                <td>B.Tech</td>
+                <td>1</td>
+                <td>HTML</td>
+                <td>85</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Riya</td>
+                <td>B.Tech</td>
+                <td>1</td>
+                <td>CSS</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Rahul</td>
+                <td>B.Tech</td>
+                <td>1</td>
+                <td>Programming</td>
+                <td>88</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
