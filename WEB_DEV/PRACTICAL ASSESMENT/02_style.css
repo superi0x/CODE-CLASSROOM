@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5fc;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: white;
+    border: 3px solid #285580;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    background-color: #142f59;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+header h2 {
+    font-size: 24px;
+}
+
+header p {
+    font-size: 12px;
+}
+
+/* Navigation */
+nav {
+    background-color: #1d4e7d;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Welcome Section */
+.welcome {
+    padding: 25px 10px;
+}
+
+.welcome h1 {
+    color: #194575;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #667788;
+    font-size: 14px;
+}
+
+/* Course Cards */
+.courses {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+.card {
+    border: 2px solid #d1e1f2;
+    border-radius: 10px;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+.course-img {
+    height: 75px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.img1 {
+    background-color: #d9eaff;
+}
+
+.img2 {
+    background-color: #d9eee7;
+}
+
+.img3 {
+    background-color: #e7e0fa;
+}
+
+.card h3 {
+    color: #194575;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 8px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom span {
+    color: #b52d20;
+    font-weight: bold;
+}
+
+button {
+    background-color: #e9ad00;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c58f00;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #142f59;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .courses {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        margin-right: 10px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
