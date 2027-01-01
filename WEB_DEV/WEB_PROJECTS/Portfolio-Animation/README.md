@@ -21,8 +21,6 @@ A sleek, obsidian dark-mode personal portfolio for **Prashant Tiwari** (Frontend
 
 In `index.html`, search for:
 - `Repo link coming soon` — replace the `<span>` inside **DevCommand** and **CyberShield** with `<a href="YOUR_REPO_URL" target="_blank" rel="noopener noreferrer" class="project-link">...</a>` once published.
-- `Add LinkedIn URL` — replace the placeholder `<div class="contact-tile is-placeholder">` with an `<a href="YOUR_LINKEDIN_URL" ...>` link.
-- `Add Resume PDF Link` — replace the placeholder `<div>` with an `<a href="resume.pdf" ...>` link.
 
 ## Running Locally
 
