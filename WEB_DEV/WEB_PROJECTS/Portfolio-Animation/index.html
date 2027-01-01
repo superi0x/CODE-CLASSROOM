@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prashant Tiwari — Frontend Developer &amp; CSE Undergraduate</title>
+  <meta name="description" content="Personal developer portfolio of Prashant Tiwari — Computer Science Engineering undergraduate passionate about interactive frontend development, C++, DSA, and software engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Pure CSS scroll progress indicator -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Atmospheric Aurora & Subtle Grid Backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Pure CSS Live Accent Palette Controls (Aurora Violet default) -->
+  <input type="radio" name="accent" id="accent-aurora" class="sr-control" checked />
+  <input type="radio" name="accent" id="accent-emerald" class="sr-control" />
+  <input type="radio" name="accent" id="accent-amber" class="sr-control" />
+  <input type="radio" name="accent" id="accent-ice" class="sr-control" />
+
+  <!-- Floating Glass Navigation -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>PRASHANT<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#lab">Motion Lab</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="accent-switcher" role="group" aria-label="Accent color theme">
+        <label for="accent-aurora" class="swatch swatch-aurora" title="Aurora Violet"></label>
+        <label for="accent-emerald" class="swatch swatch-emerald" title="Emerald Pulse"></label>
+        <label for="accent-amber" class="swatch swatch-amber" title="Solar Amber"></label>
+        <label for="accent-ice" class="swatch swatch-ice" title="Ice Cyan"></label>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="reveal-mask">
+            <span class="badge-inner">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Ghaziabad, NCR (Delhi), India &middot; Open to Internships &amp; Open Source
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="reveal-mask"><span class="reveal-line line-1">Prashant</span></span>
+            <span class="reveal-mask"><span class="reveal-line line-2"><em class="serif-accent shimmer-text">Tiwari</em><span class="title-period">.</span></span></span>
+          </h1>
+
+          <p class="hero-role reveal-fade">
+            Frontend Developer <span class="role-sep" aria-hidden="true">&middot;</span> CSE Undergraduate <span class="role-sep" aria-hidden="true">&middot;</span> Aspiring Software Engineer
+          </p>
+
+          <p class="hero-subtitle reveal-fade">
+            I&rsquo;m Prashant, a Computer Science Engineering student passionate about building elegant,
+            interactive, and user-focused digital experiences. I enjoy turning ideas into functional
+            products while continuously exploring web technologies, problem-solving, and software development.
+          </p>
+
+          <div class="hero-actions reveal-fade-delay">
+            <a href="#projects" class="btn-orbit">
+              <span class="btn-orbit-inner">
+                Explore My Work
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#contact" class="btn-glass">
+              Let&rsquo;s Connect
+            </a>
+          </div>
+
+          <div class="hero-metrics reveal-fade-delay">
+            <div class="metric">
+              <span class="metric-value">B.Tech</span>
+              <span class="metric-label">CSE Undergraduate</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">3+</span>
+              <span class="metric-label">Technologies Exploring</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">Daily</span>
+              <span class="metric-label">Building &amp; Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pure CSS 3D Floating Orbital Sculpture -->
+        <div class="hero-stage" aria-hidden="true">
+          <div class="orbital-glow"></div>
+          <div class="orbital-system">
+            <div class="orbital-core">
+              <span class="core-monogram">PT</span>
+              <div class="core-specular"></div>
+            </div>
+            <div class="ring ring-1">
+              <span class="satellite sat-1"></span>
+            </div>
+            <div class="ring ring-2">
+              <span class="satellite sat-2"></span>
+            </div>
+            <div class="ring ring-3">
+              <span class="satellite sat-3"></span>
+            </div>
+            <div class="floating-chip chip-top">
+              <span class="chip-dot"></span>
+              HTML &middot; CSS &middot; JS
+            </div>
+            <div class="floating-chip chip-bottom">
+              <span class="chip-dot"></span>
+              C++ &middot; i0x Engine
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#marquee" class="scroll-cue" aria-label="Scroll to skills marquee">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== SKILLS MARQUEE ==================== -->
+    <section id="marquee" class="marquee-section" aria-label="Technologies marquee">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>HTML5</span><i class="sep">&#10022;</i>
+          <span>CSS3</span><i class="sep">&#10022;</i>
+          <span>JavaScript</span><i class="sep">&#10022;</i>
+          <span>C++</span><i class="sep">&#10022;</i>
+          <span class="learning-item">Java (Learning)</span><i class="sep">&#10022;</i>
+          <span>Git</span><i class="sep">&#10022;</i>
+          <span>GitHub</span><i class="sep">&#10022;</i>
+          <span>VS Code</span><i class="sep">&#10022;</i>
+          <span>Data Structures &amp; Algorithms</span><i class="sep">&#10022;</i>
+          <span>Responsive Web Design</span><i class="sep">&#10022;</i>
+          <span>CSS Animations</span><i class="sep">&#10022;</i>
+          <span>Networking Fundamentals</span><i class="sep">&#10022;</i>
+          <span>Cisco Packet Tracer</span><i class="sep">&#10022;</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>HTML5</span><i class="sep">&#10022;</i>
+          <span>CSS3</span><i class="sep">&#10022;</i>
+          <span>JavaScript</span><i class="sep">&#10022;</i>
+          <span>C++</span><i class="sep">&#10022;</i>
+          <span class="learning-item">Java (Learning)</span><i class="sep">&#10022;</i>
+          <span>Git</span><i class="sep">&#10022;</i>
+          <span>GitHub</span><i class="sep">&#10022;</i>
+          <span>VS Code</span><i class="sep">&#10022;</i>
+          <span>Data Structures &amp; Algorithms</span><i class="sep">&#10022;</i>
+          <span>Responsive Web Design</span><i class="sep">&#10022;</i>
+          <span>CSS Animations</span><i class="sep">&#10022;</i>
+          <span>Networking Fundamentals</span><i class="sep">&#10022;</i>
+          <span>Cisco Packet Tracer</span><i class="sep">&#10022;</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & EDUCATION ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="eyebrow">01 &middot; About &amp; Education</span>
+          <h2 class="section-title">Learning in public, <em class="serif-accent">building with intent.</em></h2>
+          <p class="section-desc">
+            At the beginning of my software engineering journey—focused on strong fundamentals,
+            clean frontend craft, and hands-on projects that sharpen how I think and build.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Education Feature Card with Rotating Conic Border -->
+          <div class="about-edu-column scroll-reveal">
+            <article class="edu-beam-card">
+              <div class="edu-card-inner">
+                <div class="card-top">
+                  <span class="card-tag">Education</span>
+                  <span class="status-pill status-active">2026 &ndash; 2030</span>
+                </div>
+
+                <div class="edu-main">
+                  <div class="edu-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10 12 5 2 10l10 5 10-5Z" />
+                      <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                    </svg>
+                  </div>
+                  <h3>B.Tech &mdash; Computer Science &amp; Engineering</h3>
+                  <p class="edu-school">ABES Engineering College, Ghaziabad</p>
+                </div>
+
+                <div class="edu-meta">
+                  <div class="edu-meta-row">
+                    <span class="meta-key">Location</span>
+                    <span class="meta-val">Ghaziabad, NCR (Delhi), India</span>
+                  </div>
+                  <div class="edu-meta-row">
+                    <span class="meta-key">Availability</span>
+                    <span class="meta-val">Internships, Collaborations &amp; Open Source</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Current Focus Highlight Card -->
+            <article class="focus-card">
+              <span class="card-tag">Currently Building</span>
+              <div class="focus-row">
+                <span class="focus-badge">C++</span>
+                <div>
+                  <h4>i0x Chess Engine</h4>
+                  <p>Actively working on a C++ chess engine to deepen algorithmic thinking, low-level performance intuition, and problem-solving.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Interactive Journey Accordion -->
+          <div class="accordion-wrap scroll-reveal">
+            <div class="accordion-list">
+              <details class="accordion-item" open>
+                <summary class="accordion-trigger">
+                  <span><em class="acc-num">01</em> Frontend &amp; Interactive UI</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion-body">
+                  <p>Building clean, responsive frontend projects using HTML and CSS with a focus on modern typography, smooth CSS animations, and user-focused interfaces while exploring JavaScript and modern web development.</p>
+                </div>
+              </details>
+
+              <details class="accordion-item">
+                <summary class="accordion-trigger">
+                  <span><em class="acc-num">02</em> C++, DSA &amp; the i0x Chess Engine</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion-body">
+                  <p>Practising C++ and Data Structures &amp; Algorithms consistently, alongside developing the <strong>i0x chess engine</strong> in C++ to apply core computer science concepts to a real, challenging project.</p>
+                </div>
+              </details>
+
+              <details class="accordion-item">
+                <summary class="accordion-trigger">
+                  <span><em class="acc-num">03</em> Exploring Java &amp; Backend Direction</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion-body">
+                  <p>Currently learning Java and OOP fundamentals with a long-term interest in backend engineering and building scalable services with Spring Boot.</p>
+                </div>
+              </details>
+
+              <details class="accordion-item">
+                <summary class="accordion-trigger">
+                  <span><em class="acc-num">04</em> Networking, Security &amp; Open Source</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="accordion-body">
+                  <p>Working on networking and cybersecurity lab projects using Cisco Packet Tracer (VLANs, ACLs, segmentation), and eager to collaborate with other developers and contribute to open-source projects.</p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="eyebrow">02 &middot; Technical Toolkit</span>
+          <h2 class="section-title">Skills &amp; <em class="serif-accent">Learning Path</em></h2>
+          <p class="section-desc">
+            A clear snapshot of the tools I actively build with today alongside the technologies
+            I&rsquo;m currently learning and deepening.
+          </p>
+          <div class="legend-row">
+            <span class="legend-chip"><i class="dot-active"></i> Actively Using / Practising</span>
+            <span class="legend-chip"><i class="dot-learning"></i> Currently Learning / Exploring</span>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Frontend -->
+          <article class="skill-card scroll-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3>Frontend</h3>
+            </div>
+            <p class="skill-card-sub">Crafting responsive interfaces and smooth CSS motion.</p>
+            <ul class="skill-tags">
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>HTML5</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>CSS3</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>CSS Animations</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>Responsive Design</li>
+              <li class="skill-tag is-learning"><i class="dot-learning" aria-hidden="true"></i>JavaScript <small>Exploring</small></li>
+            </ul>
+          </article>
+
+          <!-- Programming -->
+          <article class="skill-card scroll-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="m7 9 3 3-3 3" />
+                  <path d="M13 15h4" />
+                </svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <p class="skill-card-sub">Problem solving, systems practice, and backend foundations.</p>
+            <ul class="skill-tags">
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>C++</li>
+              <li class="skill-tag is-learning"><i class="dot-learning" aria-hidden="true"></i>Java <small>Learning</small></li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card scroll-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" />
+                </svg>
+              </div>
+              <h3>Tools</h3>
+            </div>
+            <p class="skill-card-sub">Daily workflow, version control, and lab simulation.</p>
+            <ul class="skill-tags">
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>Git</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>GitHub</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>VS Code</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>Cisco Packet Tracer</li>
+            </ul>
+          </article>
+
+          <!-- Core Concepts -->
+          <article class="skill-card scroll-reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="5" r="2.5" />
+                  <circle cx="5" cy="19" r="2.5" />
+                  <circle cx="19" cy="19" r="2.5" />
+                  <path d="M10.8 7.2 6.2 16.8M13.2 7.2l4.6 9.6M7.5 19h9" />
+                </svg>
+              </div>
+              <h3>Core Concepts</h3>
+            </div>
+            <p class="skill-card-sub">Computer science fundamentals powering every project.</p>
+            <ul class="skill-tags">
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>DSA</li>
+              <li class="skill-tag is-active"><i class="dot-active" aria-hidden="true"></i>Computer Networks</li>
+              <li class="skill-tag is-learning"><i class="dot-learning" aria-hidden="true"></i>OOP Fundamentals <small>Exploring</small></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="eyebrow">03 &middot; Selected Work</span>
+          <h2 class="section-title">Featured <em class="serif-accent">Projects</em></h2>
+          <p class="section-desc">
+            Hands-on builds across frontend engineering, interactive CSS motion, JavaScript fundamentals,
+            and simulated enterprise network security.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: DevCommand -->
+          <article class="project-card scroll-reveal">
+            <div class="project-preview preview-dev" aria-hidden="true">
+              <div class="preview-grid-lines"></div>
+              <div class="mock-dashboard">
+                <div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span></div>
+                <div class="mock-stats">
+                  <span class="mock-tile"></span>
+                  <span class="mock-tile accent"></span>
+                  <span class="mock-tile"></span>
+                </div>
+                <div class="mock-bars">
+                  <span class="mb b1"></span><span class="mb b2"></span><span class="mb b3"></span><span class="mb b4"></span><span class="mb b5"></span><span class="mb b6"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="card-top">
+                <span class="card-tag">01 &middot; Productivity Dashboard</span>
+                <span class="status-pill status-dev">In Development</span>
+              </div>
+
+              <h3>DevCommand &mdash; Developer Command Center</h3>
+              <p>
+                A personal developer productivity dashboard designed to track coding activities,
+                development goals, GitHub progress, and daily productivity—built with an aesthetic
+                minimal interface and interactive CSS animations.
+              </p>
+
+              <ul class="tech-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>CSS Animations</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-link is-placeholder" title="Replace with repository URL when published">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                  </svg>
+                  Repo link coming soon
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CyberShield -->
+          <article class="project-card scroll-reveal">
+            <div class="project-preview preview-cyber" aria-hidden="true">
+              <div class="preview-grid-lines"></div>
+              <div class="network-topo">
+                <span class="net-ring nr-1"></span>
+                <span class="net-ring nr-2"></span>
+                <span class="net-node n-core"></span>
+                <span class="net-node n-a"></span>
+                <span class="net-node n-b"></span>
+                <span class="net-node n-c"></span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="card-top">
+                <span class="card-tag">02 &middot; Network Security Lab</span>
+                <span class="status-pill status-active">Simulation</span>
+              </div>
+
+              <h3>CyberShield &mdash; Enterprise Network Security Lab</h3>
+              <p>
+                A simulated hospital network security infrastructure demonstrating enterprise
+                networking, network segmentation, VLANs, access control lists (ACLs), intrusion
+                prevention concepts, and security monitoring.
+              </p>
+
+              <ul class="tech-list">
+                <li>Cisco Packet Tracer</li>
+                <li>Networking</li>
+                <li>VLAN</li>
+                <li>ACL</li>
+                <li>Network Security</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-link is-placeholder" title="Add repository URL when available">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                  </svg>
+                  Repo link coming soon
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Personal Portfolio Website -->
+          <article class="project-card scroll-reveal">
+            <div class="project-preview preview-portfolio" aria-hidden="true">
+              <div class="preview-grid-lines"></div>
+              <div class="mini-portfolio">
+                <span class="mp-pill"></span>
+                <span class="mp-title">PRASHANT.</span>
+                <span class="mp-line"></span>
+                <span class="mp-line short"></span>
+                <div class="mp-glow-btn"></div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="card-top">
+                <span class="card-tag">03 &middot; Web Interface</span>
+                <span class="status-pill status-active">Featured</span>
+              </div>
+
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive personal portfolio showcasing my skills, projects, learning journey,
+                and professional identity through a modern dark UI, smooth transitions, and
+                interactive CSS animations.
+              </p>
+
+              <ul class="tech-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-footer">
+                <a href="https://github.com/superi0x" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                  </svg>
+                  github.com/superi0x
+                  <span class="link-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: JavaScript Learning Projects -->
+          <article class="project-card scroll-reveal">
+            <div class="project-preview preview-js" aria-hidden="true">
+              <div class="preview-grid-lines"></div>
+              <div class="js-snippet-card">
+                <span class="js-badge">JS</span>
+                <div class="js-lines">
+                  <span class="jl w-80"></span>
+                  <span class="jl w-60 accent"></span>
+                  <span class="jl w-90"></span>
+                  <span class="jl w-50"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="card-top">
+                <span class="card-tag">04 &middot; Practice Collection</span>
+                <span class="status-pill status-dev">Ongoing</span>
+              </div>
+
+              <h3>JavaScript Learning Projects</h3>
+              <p>
+                A collection of JavaScript practice projects and implementations demonstrating my
+                understanding of programming fundamentals, functions, arrays, objects, and
+                DOM-related concepts.
+              </p>
+
+              <ul class="tech-list">
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+
+              <div class="project-footer">
+                <a href="https://github.com/superi0x" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                  </svg>
+                  github.com/superi0x
+                  <span class="link-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MOTION LAB PLAYGROUND ==================== -->
+    <section id="lab" class="section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="eyebrow">04 &middot; Interactive Playground</span>
+          <h2 class="section-title">CSS Experiments &amp; <em class="serif-accent">Motion Lab</em></h2>
+          <p class="section-desc">
+            A live sandbox of GPU-composited pure CSS animations—switch studies via radio tabs,
+            inspect curves in slow motion, and hover elements to interact.
+          </p>
+        </div>
+
+        <div class="lab-shell scroll-reveal">
+          <!-- Lab State Controls -->
+          <input type="radio" name="lab-tab" id="tab-curves" class="sr-control" checked />
+          <input type="radio" name="lab-tab" id="tab-morph" class="sr-control" />
+          <input type="radio" name="lab-tab" id="tab-prism" class="sr-control" />
+          <input type="radio" name="lab-tab" id="tab-sonar" class="sr-control" />
+          <input type="checkbox" id="lab-slowmo" class="sr-control" />
+
+          <div class="lab-toolbar">
+            <div class="lab-tabs" role="tablist" aria-label="CSS animation experiments">
+              <span class="lab-tab-indicator" aria-hidden="true"></span>
+              <label for="tab-curves" class="lab-tab">Curves</label>
+              <label for="tab-morph" class="lab-tab">Liquid Morph</label>
+              <label for="tab-prism" class="lab-tab">3D Prism</label>
+              <label for="tab-sonar" class="lab-tab">Harmonic</label>
+            </div>
+
+            <label for="lab-slowmo" class="slowmo-toggle">
+              <span class="toggle-track" aria-hidden="true">
+                <span class="toggle-thumb"></span>
+              </span>
+              <span class="toggle-label">Slow-Mo 2.5&times;</span>
+            </label>
+          </div>
+
+          <div class="lab-stage">
+            <!-- Study 1: Easing Curves -->
+            <div class="lab-panel panel-curves">
+              <div class="curves-race">
+                <div class="curve-row">
+                  <div class="curve-meta">
+                    <span class="curve-name">Spring Overshoot</span>
+                    <code class="curve-code">cubic-bezier(0.34, 1.56, 0.64, 1)</code>
+                  </div>
+                  <div class="curve-lane">
+                    <span class="runner runner-spring"></span>
+                  </div>
+                </div>
+
+                <div class="curve-row">
+                  <div class="curve-meta">
+                    <span class="curve-name">Silk Quint</span>
+                    <code class="curve-code">cubic-bezier(0.22, 1, 0.36, 1)</code>
+                  </div>
+                  <div class="curve-lane">
+                    <span class="runner runner-quint"></span>
+                  </div>
+                </div>
+
+                <div class="curve-row">
+                  <div class="curve-meta">
+                    <span class="curve-name">Symmetric Ease</span>
+                    <code class="curve-code">ease-in-out</code>
+                  </div>
+                  <div class="curve-lane">
+                    <span class="runner runner-ease"></span>
+                  </div>
+                </div>
+
+                <div class="curve-row">
+                  <div class="curve-meta">
+                    <span class="curve-name">Mechanical Linear</span>
+                    <code class="curve-code">linear</code>
+                  </div>
+                  <div class="curve-lane">
+                    <span class="runner runner-linear"></span>
+                  </div>
+                </div>
+              </div>
+              <p class="lab-caption">
+                Identical distance and duration—showing how easing turns rigid movement into tactile feel.
+              </p>
+            </div>
+
+            <!-- Study 2: Organic Liquid Morph -->
+            <div class="lab-panel panel-morph">
+              <div class="morph-arena" aria-hidden="true">
+                <div class="morph-halo"></div>
+                <div class="morph-blob morph-blob-back"></div>
+                <div class="morph-blob morph-blob-front">
+                  <span class="morph-glint"></span>
+                </div>
+              </div>
+              <p class="lab-caption">
+                Multi-point <code>border-radius</code> morphing layered with a counter-rotating aurora glow.
+              </p>
+            </div>
+
+            <!-- Study 3: Pure CSS 3D Glass Prism Cube -->
+            <div class="lab-panel panel-prism">
+              <div class="prism-scene" aria-hidden="true">
+                <div class="cube">
+                  <div class="cube-face face-front"><span>CSS</span></div>
+                  <div class="cube-face face-back"><span>3D</span></div>
+                  <div class="cube-face face-right"><span>UI</span></div>
+                  <div class="cube-face face-left"><span>PT</span></div>
+                  <div class="cube-face face-top"><span>&#10022;</span></div>
+                  <div class="cube-face face-bottom"><span>&#10022;</span></div>
+                </div>
+                <div class="cube-shadow"></div>
+              </div>
+              <p class="lab-caption">
+                Six frosted translucent planes assembled in <code>preserve-3d</code> space. Hover to pause rotation.
+              </p>
+            </div>
+
+            <!-- Study 4: Harmonic Sonar -->
+            <div class="lab-panel panel-sonar">
+              <div class="sonar-arena" aria-hidden="true">
+                <span class="sonar-ring s-1"></span>
+                <span class="sonar-ring s-2"></span>
+                <span class="sonar-ring s-3"></span>
+                <span class="sonar-ring s-4"></span>
+                <div class="sonar-core">
+                  <span class="orbit-dot od-1"></span>
+                  <span class="orbit-dot od-2"></span>
+                </div>
+              </div>
+              <p class="lab-caption">
+                Staggered <code>scale()</code> and <code>opacity</code> ripples using negative delays for instant balance.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Micro-Interaction Strip -->
+        <div class="micro-strip scroll-reveal">
+          <div class="micro-card">
+            <span class="card-tag">Elastic Type</span>
+            <div class="kinetic-word" aria-label="Craft">
+              <span class="k-char">C</span>
+              <span class="k-char">r</span>
+              <span class="k-char">a</span>
+              <span class="k-char">f</span>
+              <span class="k-char">t</span>
+            </div>
+          </div>
+
+          <div class="micro-card">
+            <span class="card-tag">GPU Wave Bars</span>
+            <div class="wave-visual" aria-hidden="true">
+              <span class="bar b1"></span><span class="bar b2"></span><span class="bar b3"></span>
+              <span class="bar b4"></span><span class="bar b5"></span><span class="bar b6"></span>
+              <span class="bar b7"></span><span class="bar b8"></span><span class="bar b9"></span>
+            </div>
+          </div>
+
+          <div class="micro-card micro-buttons">
+            <span class="card-tag">Button Physics</span>
+            <div class="btn-showcase">
+              <a href="#contact" class="demo-btn demo-sweep"><span>Liquid Fill Sweep</span></a>
+              <a href="#projects" class="demo-btn demo-shine"><span>Specular Glint</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-shell scroll-reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+
+          <div class="contact-intro">
+            <span class="eyebrow">05 &middot; Get In Touch</span>
+            <h2 class="section-title">Let&rsquo;s build something <em class="serif-accent shimmer-text">meaningful.</em></h2>
+            <p class="section-desc">
+              Open to internship opportunities, collaborations, and open-source contributions.
+              Whether you want to talk frontend, C++, networking, or a project idea—feel free to reach out.
+            </p>
+            <div class="contact-cta-row">
+              <a href="mailto:prashantti3661@gmail.com" class="btn-orbit">
+                <span class="btn-orbit-inner">
+                  Send an Email
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                    <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+              <span class="location-tag">Ghaziabad, NCR (Delhi), India</span>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Email -->
+            <a href="mailto:prashantti3661@gmail.com" class="contact-tile">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <div class="contact-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">prashantti3661@gmail.com</span>
+              </div>
+              <span class="tile-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/superi0x" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                </svg>
+              </span>
+              <div class="contact-text">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">@superi0x</span>
+              </div>
+              <span class="tile-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- LinkedIn (Placeholder) -->
+            <div class="contact-tile is-placeholder" aria-disabled="true">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+              </span>
+              <div class="contact-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Add LinkedIn URL</span>
+              </div>
+              <span class="placeholder-tag">Soon</span>
+            </div>
+
+            <!-- Resume (Placeholder) -->
+            <div class="contact-tile is-placeholder" aria-disabled="true">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                  <path d="M14 2v6h6M8 13h8M8 17h5" />
+                </svg>
+              </span>
+              <div class="contact-text">
+                <span class="contact-label">Resume</span>
+                <span class="contact-value">Add Resume PDF Link</span>
+              </div>
+              <span class="placeholder-tag">Soon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-hero scroll-reveal">
+        <span class="eyebrow">Frontend Developer &middot; CSE Undergraduate</span>
+        <p class="footer-wordmark">PRASHANT<span class="accent-dot">.</span></p>
+      </div>
+
+      <div class="footer-bar">
+        <p class="footer-note">Designed &amp; built with HTML &amp; CSS &middot; Prashant Tiwari &middot; ABES Engineering College</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#top" class="back-top">
+            Top <span aria-hidden="true">&uarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
